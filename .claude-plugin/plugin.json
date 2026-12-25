@@ -1,0 +1,31 @@
+{
+  "name": "attribution-ppc-organic-skills",
+  "displayName": "Attribution PPC & Organic - Automations.app",
+  "version": "1.0.0",
+  "description": "16 read-only skills for paid and organic acquisition, attribution models, tracking QA, reporting reconciliation, incrementality, and channel investment.",
+  "author": {
+    "name": "Automations.app",
+    "url": "https://automations.app/"
+  },
+  "homepage": "https://automations.app/",
+  "repository": "https://github.com/email-marketing-skills-hub/attribution-ppc-organic-skills",
+  "license": "MIT",
+  "icon": "./.claude-plugin/icon.png",
+  "keywords": [
+    "attribution",
+    "PPC",
+    "organic search",
+    "SEO",
+    "paid search",
+    "Google Analytics",
+    "GA4",
+    "Google Ads",
+    "Search Console",
+    "UTM",
+    "incrementality",
+    "multi-touch attribution",
+    "conversion tracking",
+    "marketing analytics",
+    "Claude skills"
+  ]
+}
