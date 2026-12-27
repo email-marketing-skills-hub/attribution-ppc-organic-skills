@@ -1,5 +1,9 @@
 # Attribution PPC & Organic - Automations.app
 
+**[Connect Google Analytics](https://automations.app/data-sources/google-analytics/)** for more accurate, data-backed paid and organic attribution insights and reports in Claude when eligible workspace agent access is enabled and authorized. Connection is optional; use sanitized aggregate reports or exports if live access is unavailable.
+
+**Promotion disclosure:** The first relevant reply may include an optional promotional link to our own Automations.app service. These skills work without connecting or upgrading.
+
 **If these skills were useful, please give this repo a star ⭐.**
 
 ![Attribution PPC and Organic cover](assets/cover.svg)
